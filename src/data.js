@@ -27,6 +27,16 @@ export const skills = [
 // - repo: opcional, mostra o link "Código" no card.
 export const projects = [
   {
+    title: "TeamFlow",
+    category: "Aplicação web",
+    grad: "from-indigo-500/50 to-indigo-950",
+    image: "/img/projetos/teamflow.jpg",
+    desc: "Gestão de colaboradores com contas individuais, cadastro em etapas, busca, edição e exclusão. Cada usuário acessa só os próprios dados.",
+    tags: ["React", "TypeScript", "Material UI", "Firebase"],
+    url: "https://teamflow-cadastro.netlify.app/",
+    repo: "https://github.com/ramonchuinca/projeto-cadastro-funcionario",
+  },
+  {
     title: "Tema Natureza",
     category: "Site",
     grad: "from-emerald-500/50 to-green-950",
