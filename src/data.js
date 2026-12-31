@@ -76,7 +76,7 @@ export const projects = [
 ];
 
 export const socials = [
-  { name: "WhatsApp", url: "https://wa.me/69993702152", cls: "bg-green-600" },
+  { name: "WhatsApp", url: "https://wa.me/5569993702152", cls: "bg-green-600" },
   {
     name: "LinkedIn",
     url: "https://www.linkedin.com/in/ramon-chuinca/",

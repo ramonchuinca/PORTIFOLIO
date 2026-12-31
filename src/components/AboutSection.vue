@@ -7,13 +7,13 @@ import { skills } from '../data'
     <div class="mx-auto max-w-6xl">
       <div class="grid items-center gap-12 lg:grid-cols-2">
         <div class="flex justify-center">
-          <img src="/img/101291937.png" alt="Foto de Ramon Chuinca"
+          <img src="/img/perfil.jpg" alt="Foto de Ramon Chuinca"
             class="aspect-square w-64 rounded-full border-4 border-brand object-cover shadow-2xl shadow-brand/10 transition duration-500 hover:scale-105 sm:w-80 lg:w-96" />
         </div>
         <div>
           <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Sobre mim</h2>
           <div class="mt-6 space-y-4 text-slate-300">
-            <p>Sou desenvolvedor Front-End com mais de dois anos de experiência e conhecimentos sólidos em
+            <p>Sou desenvolvedor Front-End com quase 3 anos de experiência e conhecimentos sólidos em
               <span class="font-semibold text-brand">HTML, CSS, JavaScript, PHP, Laravel, Vue.js, MySQL e Docker</span>.</p>
             <p>Desde que comecei na programação, me dedico a aprimorar minhas habilidades aplicando-as em projetos reais, contribuindo com soluções web dinâmicas e eficientes e colaborando com equipes multifuncionais.</p>
             <p>Gosto de aprender novas tecnologias e de desafios que expandam meu conhecimento. Será um prazer contribuir com a sua equipe.</p>

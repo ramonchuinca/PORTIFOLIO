@@ -11,7 +11,7 @@ const open = ref(false)
       <nav class="hidden gap-8 md:flex">
         <RouterLink v-for="l in links" :key="l.to" :to="l.to" class="text-sm font-medium text-slate-300 transition hover:text-brand">{{ l.label }}</RouterLink>
       </nav>
-      <button @click="open = !open" class="rounded-lg border border-white/15 p-2 md:hidden" aria-label="Abrir menu">
+      <button @click="open = !open" class="rounded-lg border border-white/15 p-2 md:hidden" :aria-label="open ? 'Fechar menu' : 'Abrir menu'" :aria-expanded="open">
         <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path v-if="!open" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
           <path v-else stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
