@@ -27,6 +27,16 @@ export const skills = [
 // - repo: opcional, mostra o link "Código" no card.
 export const projects = [
   {
+    title: "Meu Controle Financeiro",
+    category: "Aplicação web",
+    grad: "from-blue-500/50 to-slate-950",
+    image: "/img/projetos/financeiro.jpg",
+    desc: "Controle de dívidas, parcelas, gastos e renda, com juros, estornos e relatórios. Mais de 500 testes automatizados. O primeiro acesso pode levar 1 minuto.",
+    tags: ["Laravel", "Vue.js", "MySQL", "Docker"],
+    url: "https://controle-financeiro-pessoall.netlify.app/",
+    repo: "https://github.com/ramonchuinca/controle-financeiros",
+  },
+  {
     title: "TeamFlow",
     category: "Aplicação web",
     grad: "from-indigo-500/50 to-indigo-950",
